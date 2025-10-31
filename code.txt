@@ -1,2 +1,6 @@
 hello world
+<<<<<<< HEAD
 xin chao Ho Hai Dang sv1
+=======
+xin vao Tran Van Huy sv2
+>>>>>>> 0306231028-Tran-Van-Huy-sv2
